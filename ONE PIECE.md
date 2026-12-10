@@ -58,6 +58,7 @@ definire come pirata tutti quelli che appartengonoA Ciurma o armata rivoluzionar
 - faParte (Dominio: Personaggio, Range: Ciurma)
 - possiedeFrutto (Dominio: Personaggio, Range: FruttoDelDiavolo)
 - capitanoDi / haCapitano(Dominio: Personaggio, Range: Ciurma / Nave)
+- wasMemberOf per comprendere i cambi di ciurma o di alleanze
 - alleatoDi / nemicoDi (Relazioni simmetriche o inverse tra personaggi/organizzazioni)
 - **Data Properties:** nomePersonaggio, tagliaBounty, eta, primoCapitolo, primoEpisodio, numeroMembri, possiedeHaki.
 
