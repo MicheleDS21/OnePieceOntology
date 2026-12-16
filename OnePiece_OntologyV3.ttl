@@ -12,14 +12,8 @@
 #    Classes
 #################################################################
 
-###  http://unibo/one-piece-ontology#crew
-:crew rdf:type owl:Class ;
-      rdfs:subClassOf :pirate .
-
-
-###  http://unibo/one-piece-ontology#strawHats
-:strawHats rdf:type owl:Class ;
-           rdfs:subClassOf :fourEmperors .
+###  http://unibo/one-piece-ontology#saga
+:saga rdf:type owl:Class .
 
 
 ###  http://unibo/one-piece-ontology/CP0
@@ -263,11 +257,6 @@
            rdfs:subClassOf :powers .
 
 
-###  http://unibo/one-piece-ontology/saga
-:saga rdf:type owl:Class ;
-      rdfs:subClassOf :weapons .
-
-
 ###  http://unibo/one-piece-ontology/seraphim
 :seraphim rdf:type owl:Class ;
           rdfs:subClassOf :governmentCyborgs .
@@ -286,6 +275,11 @@
 ###  http://unibo/one-piece-ontology/soru
 :soru rdf:type owl:Class ;
       rdfs:subClassOf :rokushiki .
+
+
+###  http://unibo/one-piece-ontology/strawHats
+:strawHats rdf:type owl:Class ;
+           rdfs:subClassOf :fourEmperors .
 
 
 ###  http://unibo/one-piece-ontology/swords
